@@ -1,0 +1,13 @@
+#    Mapblocks that all loaders of one player may keep active together. A mapblock
+#    is a cube of 16 x 16 x 16 blocks.
+ender_links_max_blocks_per_player (Loaded mapblocks per player) int 27 0 4096
+
+#    Mapblocks that all loaders of the server may keep active together.
+ender_links_max_blocks_total (Loaded mapblocks in total) int 200 0 65536
+
+#    Loaders go on while their owner is not in the game.
+ender_links_load_when_owner_offline (Load while the owner is offline) bool true
+
+#    Without this, neither the Spot Loader nor the Chunk Loader does anything, and
+#    they cannot be crafted.
+ender_links_enable_chunk_loader (Enable loaders) bool true

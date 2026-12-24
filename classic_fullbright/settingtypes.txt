@@ -1,0 +1,6 @@
+#    Players need the "fullbright" privilege to use the effect.
+classic_fullbright_require_privilege (Require a privilege) bool false
+
+#    Show a button in the Mineclonia survival inventory.
+#    Turn it off if another mod changes the inventory screen.
+classic_fullbright_inventory_button (Show inventory button) bool true

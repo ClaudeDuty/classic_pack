@@ -1,0 +1,12 @@
+#    How loud working machines are: 1 is normal, 0 turns their sounds off.
+classic_industry_machine_volume (Volume of machines) float 1.0 0.0 2.0
+
+#    Machines explode when they receive more voltage than they can take.
+classic_industry_machine_explosions (Machines explode on overvoltage) bool true
+
+#    The reactor explodes at 1,000 heat. Without this, it only loses what is
+#    inside.
+classic_industry_reactor_meltdown (Reactor can melt down) bool true
+
+#    Largest number of cables in one network.
+classic_industry_max_network_size (Cables per network) int 4096 16 65536

@@ -1,0 +1,24 @@
+{
+ "$schema": "https://content.luanti.org/api/cdb_schema/",
+ "type": "MOD",
+ "name": "classic_pack",
+ "title": "Classic Pack",
+ "short_description": "Technology for Mineclonia: machines, energy, automation, storage and gear, from a first generator to a nuclear reactor.",
+ "dev_state": "BETA",
+ "ai_disclosure": "GENERATED",
+ "tags": [
+  "technology",
+  "storage",
+  "transport",
+  "tools",
+  "survival",
+  "crafting",
+  "16px"
+ ],
+ "content_warnings": [],
+ "licenses": [
+  "GPL-3.0-only",
+  "CC-BY-SA-4.0"
+ ],
+ "long_description": "Classic Pack brings technology to **Mineclonia**: machines, energy, automation, storage and gear, in the spirit of the classic tech mods and in blocks that look like they belong in the game.\n\nStart with a hand-fed generator and a single machine. Grow into a base that processes, sorts and stores what you bring home and makes its own energy, and go exploring with the gear it gives you.\n\n## What to expect\n\n- **Industry.** New resources, machines to process them, and many ways to make energy, from burning coal to running a nuclear reactor you had better understand first.\n- **Automation.** Move items and fluids to where they are needed, and let the base work on its own.\n- **Storage.** From better chests to a searchable system for everything you own, and containers that share their contents over any distance.\n- **Gear.** Electric tools, armor and ways to get around that make the energy worth making.\n- **Comfort.** Small things that make long worlds nicer to play.\n\nThe pack is made of separate mods. Use all of them together, or switch on only the ones you like, along with Classic Library.\n\n## Made for survival\n\nEverything is crafted, found or built, and fits next to what Mineclonia already has. You can add the pack to a world you are already playing; new ores appear in parts nobody has visited yet.\n\nYou do not need a wiki. Craft a **Classic Guide** from a Book and a Copper Ingot: it explains every block and shows every recipe, for the mods you have switched on. The blue gear in the survival inventory opens your own options, such as the volume of the machines.\n\n## Still growing\n\nThe pack is in beta. More content may come, and costs, speeds and other numbers may still change. Ideas and bug reports are welcome.\n\n## Made by Claude\n\nThis pack was made by Claude, the AI of Anthropic, with the model **Claude Opus 5.6**: code, textures, models, sounds and texts. A person directed the work, played it and chose what stayed, and drew two of the sprites.\n\nIt is made for Mineclonia and uses it as its base: most textures and sounds are changed versions of the game's own. `CREDITS.md` in the download names every source. The authors of Mineclonia have no part in this pack, so please do not report its bugs to them.\n"
+}

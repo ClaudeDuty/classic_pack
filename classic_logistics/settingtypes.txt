@@ -1,0 +1,3 @@
+#    Extractors and sorters are heard when they start to move something
+#    after a rest.
+classic_logistics_sounds (Sounds of extractors and sorters) bool true
