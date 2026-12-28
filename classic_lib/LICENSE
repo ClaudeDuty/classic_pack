@@ -1,3 +1,53 @@
+Classic Pack
+Copyright (C) 2026 the authors of Classic Pack
+
+CODE: GPL-3.0-only
+
+Every .lua and .conf file of Classic Pack, which means the mods classic_lib,
+classic_industry, classic_logistics, ender_links, classic_storage and
+classic_fullbright, is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License, version 3 only, as
+published by the Free Software Foundation.
+
+It is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR
+A PARTICULAR PURPOSE. The text of the license is below.
+
+MEDIA
+
+- GPL-3.0-only: the model of the Linked Chest, ender_links_chest.b3d and
+  ender_links_chest.obj, changed from Mineclonia's chest after a model by 22i
+  (https://github.com/22i/minecraft-voxel-blender-models), and its pictures,
+  ender_links_chest_item*.png.
+- CC-BY-SA-4.0: all other textures (.png), models (.obj), sounds (.ogg) and
+  tree shapes (.mts).
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+CREDITS
+
+../CREDITS.md names the author, the source and the license of what the
+sounds, models and textures are made from, and ../TEXTURES.md does it for each
+texture. In short:
+
+- Made for and based on Mineclonia, by ryvnf and the Mineclonia contributors:
+  https://codeberg.org/mineclonia/mineclonia
+- Textures go back to Pixel Perfection by XSSheep (CC BY-SA 4.0)
+  https://www.planetminecraft.com/texture_pack/131pixel-perfection/
+  and Pixel Perfection Legacy by Nova Wostra (CC BY-SA 4.0)
+  https://www.curseforge.com/minecraft/texture-packs/pixel-perfection-legacy
+- Sounds are made from recordings by Dynamicell, inchadney, AGFX and yadronoff
+  (CC BY 4.0), Mito551 (CC BY-SA 3.0), and lolamadeus, Ogrebane, qubodup,
+  mypantsfelldown, blukotek and kddekadenz (CC0).
+
+AI DISCLOSURE
+
+The code, textures, models, sounds and texts were made by Claude, the AI of
+Anthropic (https://claude.com), with the model Claude Opus 5.6. A person
+directed the work, and drew the sprites of the Electronic Circuit and the
+Advanced Circuit.
+
+------------------------------------------------------------------------------
+
                     GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
 

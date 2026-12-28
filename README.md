@@ -34,5 +34,6 @@ This is a beta: numbers such as costs and speeds may still change.
 
 ## License
 
-Code: GPL-3.0-only, see `LICENSE`. Textures, models and sounds: CC BY-SA 4.0, most of them
-made from Mineclonia's; see `CREDITS.md`.
+Code and the model of the Linked Chest: GPL-3.0-only. All other textures, models and sounds:
+CC BY-SA 4.0, most of them made from Mineclonia's. `LICENSE` has the details, `CREDITS.md` the
+authors and sources, and `TEXTURES.md` the origin of every texture.
